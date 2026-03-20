@@ -1,0 +1,192 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+display:flex;
+justify-content:center;
+padding:40px;
+}
+
+.container{
+width:900px;
+}
+
+h1{
+text-align:center;
+color:white;
+margin-bottom:30px;
+font-size:40px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:25px;
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+h2{
+margin-bottom:15px;
+color:#444;
+}
+
+.mensaje{
+padding:10px 12px;
+border-radius:8px;
+margin:6px 0 10px;
+font-size:14px;
+}
+
+.mensaje-error{
+background:#ffe9e9;
+color:#a11111;
+border:1px solid #ffc9c9;
+}
+
+.mensaje-exito{
+background:#e8f8ea;
+color:#196c2f;
+border:1px solid #c8eecf;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #ddd;
+font-size:14px;
+}
+
+select{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #ddd;
+font-size:14px;
+background:white;
+}
+
+input:focus{
+outline:none;
+border:1px solid #667eea;
+box-shadow:0 0 6px rgba(102,126,234,0.5);
+}
+
+button{
+background:linear-gradient(135deg,#667eea,#764ba2);
+color:white;
+border:none;
+padding:12px;
+border-radius:8px;
+margin-top:10px;
+font-size:15px;
+cursor:pointer;
+width:100%;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.light-btn{
+background:#ffffff;
+color:#4f46a5;
+border:1px solid #c7c5f5;
+font-weight:600;
+}
+
+.light-btn:hover{
+transform:none;
+background:#f3f2ff;
+}
+
+.logout-btn{
+width:auto;
+padding:10px 18px;
+margin:0 0 18px auto;
+display:block;
+}
+
+.create-account-btn{
+width:100%;
+padding:12px;
+margin:8px 0 0;
+display:block;
+}
+
+.create-event-btn{
+margin-bottom:20px;
+}
+
+.eventos-card:hover{
+transform:none;
+}
+
+.evento{
+background:#f8f9ff;
+border-left:6px solid #667eea;
+padding:15px;
+margin-top:10px;
+border-radius:8px;
+}
+
+.evento strong{
+font-size:16px;
+color:#333;
+}
+
+.filtros{
+display:grid;
+grid-template-columns:1fr 1fr auto;
+gap:10px;
+align-items:end;
+margin-bottom:12px;
+}
+
+.filtros button{
+width:auto;
+padding:12px 16px;
+margin:8px 0;
+}
+
+.evento-acciones{
+display:flex;
+gap:8px;
+margin-top:10px;
+}
+
+.evento-acciones button{
+width:auto;
+padding:10px 14px;
+margin-top:0;
+}
+
+@media (max-width: 720px){
+.filtros{
+grid-template-columns:1fr;
+}
+
+.filtros button,
+.evento-acciones button{
+width:100%;
+}
+
+.evento-acciones{
+flex-direction:column;
+}
+}
